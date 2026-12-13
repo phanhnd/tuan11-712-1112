@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Áo thun cotton",
+      "price": 29.99,
+      "category": "quần áo"
+    },
+    {
+      "id": 2,
+      "title": "Tai nghe không dây",
+      "price": 199.00,
+      "category": "điện tử"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Nguyễn Văn A"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project: Form & localStorage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Luu tru du lieu tu Form</h1>
+        <p class="subtitle">Nhập thông tin, gửi form và kiểm tra dữ liệu vẫn còn khi tải lại trang.</p>
+
+        <form novalidate class="card" id="entry-form">
+            <div class="field">
+                <label for="title">Tiêu đề</label>
+                <input type="text" id="title" placeholder="Ví dụ: Ôn tập Event Loop" required>
+            </div>
+
+            <div class="field">
+                <label for="category">Danh mục</label>
+                <select name="category" id="category">
+                    <option value="Hoc tap">Hoc tap</option>
+                    <option value="Cong viec">Cong viec</option>
+                    <option value="Ca nhan">Ca nhan</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="note">Ghi chu chi tiet</label>
+                <textarea name="not" id="note" rows="3" placeholder="Ghi nhanh y chinh..."></textarea>
+            </div>
+
+            <p class="error-msg" id="form-error" role="alert" hidden></p>
+
+            <div class="actions">
+                <button type="submit" class="btn-primary">Luu ban ghi</button>
+                <button type="button" id="clear-all-btn">Xoa tat ca</button>
+            </div>
+        </form>
+
+        <section class="card">
+            <div class="list-header">
+                <h2>Du lieu da luu (<span id="entry-count">0</span>)</h2>
+            </div>
+            <ul id="entry-list" class="entry-list"></ul>
+        </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

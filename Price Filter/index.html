@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="filter-container">
+        <h3 class="filter-title">FILTER BY PRICE</h3>
+
+        <div class="price-inputs">
+            <div class="price-box">
+                <span>$</span><span id="min-price">0</span>
+            </div>
+            <div class="price-box">
+                <span>$</span><span id="max-price">50,000.00</span>
+            </div>
+        </div>
+
+        <div class="slider-container">
+            <div class="slider-track"></div>
+
+            <input type="range" id="min-range" min="0" max="50000" value="0" step="100">
+            <input type="range" id="max-range" min="0" max="50000" value="50000" step="100">
+        </div>
+
+        <button class="apply-btn">Apply</button>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

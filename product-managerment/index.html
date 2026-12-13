@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Shop API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mini Shop</h1>
+        <div class="cart-icon">
+            🛒 Giỏ hàng: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Cot trai: San pham -->
+        <section class="products-section">
+            <div id="product-list" class="product-grid">
+                <!-- San pham se duoc render o day -->
+                 <div class="loading">Đang tải sản phẩm...</div>
+            </div>
+
+            <!-- Phân trang -->
+             <div class="pagination" id="pagination">
+                <!-- Nut phan trang se duoc render o day -->
+             </div>
+        </section>
+
+        <!-- Cot phai: Gio hang -->
+         <aside class="cart-section">
+            <h2>Giỏ hàng của bạn</h2>
+            <div id="cart-items" class="cart-list">
+                <!-- Item trong giỏ sẽ hiện ở đây -->
+                 <p class="empty-msg">Chưa có sản phẩm nào.</p>
+            </div>
+            <div class="cart-footer">
+                <h3>Tổng tiền: <span id="total-price">$0.00</span></h3>
+                <button id="checkout-btn" class="btn-checkout">Thanh toán</button>
+            </div>
+         </aside>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

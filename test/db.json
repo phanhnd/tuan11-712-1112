@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Nike Air Max",
+      "price": 120,
+      "category": "Shoes"
+    },
+    {
+      "id": "2",
+      "name": "Adidas Ultraboost",
+      "price": 150,
+      "category": "Shoes"
+    }
+  ],
+  "reviews": [
+    {
+        "id": "RW1",
+        "name": "Iron Man",
+        "content": "I am Iron Man"
+    },
+    {
+      "id": "RW2",
+      "name": "Captain American",
+      "content": "I can do this all day."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
